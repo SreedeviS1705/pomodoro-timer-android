@@ -24,3 +24,8 @@ dependencyResolutionManagement {
 
 rootProject.name = "PomodoroTimer"
 include(":app")
+include(":core:model")
+include(":core:data")
+include(":core:ui")
+include(":feature:timer")
+include(":feature:settings")
