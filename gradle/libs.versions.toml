@@ -9,10 +9,10 @@ activityCompose = "1.13.0"
 kotlin = "2.2.10"
 composeBom = "2026.02.01"
 
-ksp = "2.0.21-1.0.28" # Match the prefix to your Kotlin version!
-hilt = "2.52"
+ksp = "2.3.4"
+hilt = "2.59.2"
 hiltNavigationCompose = "1.2.0"
-room = "2.6.1"
+room = "2.8.4"
 datastore = "1.1.1"
 navigationCompose = "2.8.4"
 kotlinxSerialization = "1.7.3"
