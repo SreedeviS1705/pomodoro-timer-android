@@ -9,7 +9,7 @@ enum class TimerStatus {
 
 data class TimerState(
     val sessionType: SessionType = SessionType.FOCUS,
-    val staus: TimerStatus = TimerStatus.IDLE,
+    val status: TimerStatus = TimerStatus.IDLE,
     val totalDurationMills : Long = 25 * 60 * 1000L,
     val remainingMills : Long = 25 * 60 * 1000L,
     val completedFocusInCycle : Int = 0,
