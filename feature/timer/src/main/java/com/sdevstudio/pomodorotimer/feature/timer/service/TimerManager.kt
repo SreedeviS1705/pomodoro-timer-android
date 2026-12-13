@@ -6,8 +6,8 @@ import com.sdevstudio.pomodorotimer.core.model.SessionType
 import com.sdevstudio.pomodorotimer.core.model.TimerState
 import com.sdevstudio.pomodorotimer.core.model.TimerStatus
 import com.sdevstudio.pomodorotimer.core.model.UserSettings
-import com.sdevstudio.pomodotimer.core.data.repository.SessionLogRepository
-import com.sdevstudio.pomodotimer.core.data.repository.SettingsRepository
+import com.sdevstudio.pomodorotimer.core.data.repository.SessionLogRepository
+import com.sdevstudio.pomodorotimer.core.data.repository.SettingsRepository
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job

@@ -9,7 +9,7 @@ import com.sdevstudio.pomodorotimer.core.model.TimerState
 import com.sdevstudio.pomodorotimer.core.model.TimerStatus
 import com.sdevstudio.pomodorotimer.feature.timer.service.PomodoroTimerService
 import com.sdevstudio.pomodorotimer.feature.timer.service.TimerManager
-import com.sdevstudio.pomodotimer.core.data.repository.SessionLogRepository
+import com.sdevstudio.pomodorotimer.core.data.repository.SessionLogRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.flow.SharingStarted

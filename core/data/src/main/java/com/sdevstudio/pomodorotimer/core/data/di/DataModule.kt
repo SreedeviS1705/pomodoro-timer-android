@@ -1,16 +1,16 @@
-package com.sdevstudio.pomodotimer.core.data.di
+package com.sdevstudio.pomodorotimer.core.data.di
 
 import android.content.Context
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.preferencesDataStore
 import androidx.room.Room
-import com.sdevstudio.pomodotimer.core.data.database.PomodoroDatabase
-import com.sdevstudio.pomodotimer.core.data.database.SessionLogDao
-import com.sdevstudio.pomodotimer.core.data.repository.SessionLogRepository
-import com.sdevstudio.pomodotimer.core.data.repository.SessionLogRepositoryImpl
-import com.sdevstudio.pomodotimer.core.data.repository.SettingsRepository
-import com.sdevstudio.pomodotimer.core.data.repository.SettingsRepositoryImpl
+import com.sdevstudio.pomodorotimer.core.data.database.PomodoroDatabase
+import com.sdevstudio.pomodorotimer.core.data.database.SessionLogDao
+import com.sdevstudio.pomodorotimer.core.data.repository.SessionLogRepository
+import com.sdevstudio.pomodorotimer.core.data.repository.SessionLogRepositoryImpl
+import com.sdevstudio.pomodorotimer.core.data.repository.SettingsRepository
+import com.sdevstudio.pomodorotimer.core.data.repository.SettingsRepositoryImpl
 import dagger.Binds
 import dagger.Module
 import dagger.Provides

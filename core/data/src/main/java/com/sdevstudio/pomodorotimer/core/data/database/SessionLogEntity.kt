@@ -1,4 +1,4 @@
-package com.sdevstudio.pomodotimer.core.data.database
+package com.sdevstudio.pomodorotimer.core.data.database
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey

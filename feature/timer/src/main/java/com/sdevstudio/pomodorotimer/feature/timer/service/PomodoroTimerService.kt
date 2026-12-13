@@ -7,7 +7,7 @@ import android.content.pm.ServiceInfo
 import android.os.Build
 import android.os.IBinder
 import com.sdevstudio.pomodorotimer.core.model.TimerStatus
-import com.sdevstudio.pomodotimer.core.data.repository.SettingsRepository
+import com.sdevstudio.pomodorotimer.core.data.repository.SettingsRepository
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers

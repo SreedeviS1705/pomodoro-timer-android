@@ -1,4 +1,4 @@
-package com.sdevstudio.pomodotimer.core.data.repository
+package com.sdevstudio.pomodorotimer.core.data.repository
 
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences

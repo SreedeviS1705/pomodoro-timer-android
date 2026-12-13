@@ -1,4 +1,4 @@
-package com.sdevstudio.pomodotimer.core.data.repository
+package com.sdevstudio.pomodorotimer.core.data.repository
 
 import com.sdevstudio.pomodorotimer.core.model.UserSettings
 import kotlinx.coroutines.flow.Flow

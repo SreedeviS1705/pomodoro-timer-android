@@ -1,4 +1,4 @@
-package com.sdevstudio.pomodotimer.core.data.database
+package com.sdevstudio.pomodorotimer.core.data.database
 
 import androidx.room.Database
 import androidx.room.RoomDatabase

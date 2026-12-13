@@ -1,10 +1,10 @@
-package com.sdevstudio.pomodotimer.core.data.repository
+package com.sdevstudio.pomodorotimer.core.data.repository
 
 import com.sdevstudio.pomodorotimer.core.model.DailySessionSummary
 import com.sdevstudio.pomodorotimer.core.model.SessionLog
 import com.sdevstudio.pomodorotimer.core.model.SessionType
-import com.sdevstudio.pomodotimer.core.data.database.SessionLogDao
-import com.sdevstudio.pomodotimer.core.data.database.toEntity
+import com.sdevstudio.pomodorotimer.core.data.database.SessionLogDao
+import com.sdevstudio.pomodorotimer.core.data.database.toEntity
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import javax.inject.Inject
